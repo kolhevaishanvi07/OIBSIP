@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Temperature Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">🌡️ Temp<span>Convert</span></div>
+            <button id="themeBtn">☀️</button>
+        </header>
+
+        <main class="converter">
+
+            <div class="heading">
+                <p class="tag">SMART TEMPERATURE TOOL</p>
+                <h1>Temperature <span>Converter</span></h1>
+                <p>Convert temperatures quickly and accurately.</p>
+            </div>
+
+            <div class="converter-box">
+
+                <div class="input-group">
+                    <label for="temperature">Enter Temperature</label>
+                    <input type="number" id="temperature"
+                           placeholder="Enter a value..." step="any">
+                </div>
+
+                <div class="select-row">
+
+                    <div class="input-group">
+                        <label for="fromUnit">From</label>
+                        <select id="fromUnit">
+                            <option value="C">Celsius (°C)</option>
+                            <option value="F">Fahrenheit (°F)</option>
+                            <option value="K">Kelvin (K)</option>
+                        </select>
+                    </div>
+
+                    <button class="swap-btn" id="swapBtn"
+                            title="Swap units">⇄</button>
+
+                    <div class="input-group">
+                        <label for="toUnit">To</label>
+                        <select id="toUnit">
+                            <option value="F">Fahrenheit (°F)</option>
+                            <option value="C">Celsius (°C)</option>
+                            <option value="K">Kelvin (K)</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button id="convertBtn" class="convert-btn">
+                    Convert Temperature →
+                </button>
+
+                <p id="error" class="error"></p>
+
+                <div class="result-box">
+                    <p>CONVERTED RESULT</p>
+                    <h2 id="result">--</h2>
+                    <span id="resultLabel">Your result will appear here</span>
+                </div>
+
+                <button id="resetBtn" class="reset-btn">
+                    ↻ Reset Converter
+                </button>
+
+            </div>
+
+            <div class="info-cards">
+                <div class="info-card">
+                    <span>❄️</span>
+                    <h3>Celsius</h3>
+                    <p>°C</p>
+                </div>
+
+                <div class="info-card">
+                    <span>🔥</span>
+                    <h3>Fahrenheit</h3>
+                    <p>°F</p>
+                </div>
+
+                <div class="info-card">
+                    <span>🌍</span>
+                    <h3>Kelvin</h3>
+                    <p>K</p>
+                </div>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>Designed with ❤️ | Temperature Converter © 2026</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
